@@ -35,3 +35,7 @@ DEL connections  : delete a given key and associated value, SET-if-not-exists (c
 #Run server
 
 `redis-server`
+
+#Connect
+
+`telnet localhost 6379`
